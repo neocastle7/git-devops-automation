@@ -40,3 +40,7 @@ Tecnologias Usadas:
 - Git 
 - GitHub
 - MarkDown
+
+## adicionando conteudo remotamente
+
+## como trabalhar com git
